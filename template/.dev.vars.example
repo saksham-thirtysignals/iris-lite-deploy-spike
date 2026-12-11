@@ -1,0 +1,6 @@
+# Required secret with a placeholder value
+SPIKE_REQUIRED_SECRET=replace-me
+# Optional secret, intentionally blank
+SPIKE_OPTIONAL_SECRET=
+# Plain value with a default
+SPIKE_PLAIN_VALUE=default-value

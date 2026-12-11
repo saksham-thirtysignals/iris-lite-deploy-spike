@@ -1,0 +1,37 @@
+{
+  "name": "iris-lite-deploy-spike-template",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  },
+  "cloudflare": {
+    "bindings": {
+      "SPIKE_REQUIRED_SECRET": {
+        "description": "Required secret. Any text works, e.g. the output of `openssl rand -hex 16`."
+      },
+      "SPIKE_OPTIONAL_SECRET": {
+        "description": "**Optional** secret. Leave blank to skip. See [the docs](https://developers.cloudflare.com/workers/configuration/secrets/)."
+      },
+      "SPIKE_PLAIN_VALUE": {
+        "description": "Plain value with a default from `.dev.vars.example`."
+      },
+      "SPIKE_GREETING": {
+        "description": "A `vars` entry from wrangler.jsonc (default: hello from the spike)."
+      },
+      "AI": {
+        "description": "Workers AI binding, no setup needed."
+      },
+      "CHANNEL": {
+        "description": "Durable Object class `IrisChannel` (SQLite)."
+      },
+      "WORKSPACE": {
+        "description": "Durable Object class `IrisWorkspace` (SQLite)."
+      }
+    }
+  }
+}

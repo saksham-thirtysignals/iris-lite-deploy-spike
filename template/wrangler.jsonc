@@ -1,0 +1,19 @@
+{
+  "name": "iris-lite-saksham-deploy-spike",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "ai": { "binding": "AI" },
+  "vars": {
+    "SPIKE_GREETING": "hello from the spike"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "CHANNEL", "class_name": "IrisChannel" },
+      { "name": "WORKSPACE", "class_name": "IrisWorkspace" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["IrisChannel", "IrisWorkspace"] }
+  ]
+}
